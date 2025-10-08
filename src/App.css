@@ -1,0 +1,25 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.result {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: space-around;
+}
+
+form {
+  display: flex;
+  align-items: center;
+}
+
+form div:nth-child(2) {
+  margin-left: 1rem;
+}
+
+button {
+  margin-left: 1rem;
+}
