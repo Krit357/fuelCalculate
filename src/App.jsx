@@ -98,10 +98,10 @@ function App() {
 
         <div>
           <h2>FuelValue:{mainValue}</h2>
-          <div>20%: {twentyFuelValue}</div>
-          <div>40%: {fourtyFuelValue}</div>
-          <div>60%: {sixtyFuelValue}</div>
-          <div>80%: {eightyFuelValue}</div>
+          <div>20%: {twentyFuelValue.toFixed(0)}</div>
+          <div>40%: {fourtyFuelValue.toFixed(0)}</div>
+          <div>60%: {sixtyFuelValue.toFixed(0)}</div>
+          <div>80%: {eightyFuelValue.toFixed(0)}</div>
         </div>
 
         <p>เปอร์เซ็นน้ำมันที่เลือก: {percent}%</p>
